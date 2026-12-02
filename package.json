@@ -1,0 +1,15 @@
+{
+  "name": "nutriflow-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NutriFlow — трекер питания и КБЖУ: расчёт нормы по формуле Миффлина — Сан-Жеора, дневник, вода, график за 7 дней, экспорт CSV",
+  "scripts": {
+    "start": "npx serve -s . -l $PORT"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
